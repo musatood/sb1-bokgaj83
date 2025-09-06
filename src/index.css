@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    direction: rtl;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-block bg-primary-500 text-white px-4 py-2 rounded-md cursor-pointer no-underline transition-colors duration-300 hover:bg-primary-600;
+  }
+  
+  .btn-danger {
+    @apply bg-accent-500 hover:bg-accent-600;
+  }
+  
+  .btn-success {
+    @apply bg-success-500 hover:bg-success-600;
+  }
+  
+  .stat-card {
+    @apply bg-gray-100 p-5 rounded-lg text-center shadow-md;
+  }
+  
+  .stat-card h3 {
+    @apply text-4xl text-primary-500 mb-2;
+  }
+}
